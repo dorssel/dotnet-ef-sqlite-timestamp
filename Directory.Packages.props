@@ -17,11 +17,11 @@ SPDX-License-Identifier: MIT
     <PackageVersion Include="Microsoft.EntityFrameworkCore.Sqlite" Version="11.0.0" />
     <!-- unit tests -->
     <PackageVersion Include="JunitXml.TestLogger" Version="8.1.0" />
-    <PackageVersion Include="Microsoft.EntityFrameworkCore.InMemory" Version="11.0.0" />
+    <PackageVersion Include="Microsoft.EntityFrameworkCore.InMemory" Version="11.0.1" />
     <!-- fuzzing tests -->
     <PackageVersion Include="FsCheck" Version="3.6.0" />
     <!-- Example -->
-    <PackageVersion Include="Microsoft.EntityFrameworkCore.Design" Version="11.0.0" />
+    <PackageVersion Include="Microsoft.EntityFrameworkCore.Design" Version="11.0.1" />
     <!-- Transitive pins for vulnerable/deprecated packages -->
     <!-- none at this time -->
   </ItemGroup>
